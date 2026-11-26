@@ -1,0 +1,68 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "kind": "decision",
+    "orn": "7Q2K-000001",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "seq": 2,
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "channel": "call",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "mode": "verdict",
+    "outcome": "REJECTED",
+    "reason_codes": [
+      "CONV-NOT-DECISION-MAKER"
+    ],
+    "stages": [
+      {
+        "stage": "conversation",
+        "status": "fail",
+        "reason_codes": [
+          "CONV-NOT-DECISION-MAKER"
+        ],
+        "evidence": [
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 0,
+              "start_char": 0,
+              "end_char": 56
+            },
+            "commit": "588f82eaa4d85bbf0e9b02c8471787a424cb65ba82df0f8aa23fa76e500aefcc"
+          }
+        ]
+      }
+    ],
+    "observation_set_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+    "producers": [
+      {
+        "role": "extractor",
+        "name": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "served_model": "claude-sonnet-5-5",
+        "prompt_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "runs": 3
+      }
+    ],
+    "evidence_hashes": {
+      "transcript_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "supersedes": null,
+    "actor": {
+      "type": "system",
+      "ref_hash": null
+    },
+    "note": null,
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "key_id": "test-1"
+  },
+  "hash": "9d5773ba4bc812b1380677a0dad45b39bebecf6a7f6d0772df00933dd933356f",
+  "signature": "MCym0jl4nvbObCg3i4K6yBNBchtkX52VeLMJVtyUByjshe6Nk1BGMc-LjC5jbTpzJhztKTBi9Lf-Mtd8B8HcBA"
+}

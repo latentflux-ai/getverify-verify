@@ -1,0 +1,36 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "key_id": "test-1",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "note": null,
+    "kind": "resolution",
+    "orn": "7Q2K-000002",
+    "seq": 2,
+    "prev_hash": "a6ec71fd9b00fcfeb52b91adfa732aac17d6a6388fe7fd101575f1c54e52a764",
+    "supersedes": {
+      "orn": "7Q2K-000001",
+      "hash": "a6ec71fd9b00fcfeb52b91adfa732aac17d6a6388fe7fd101575f1c54e52a764"
+    },
+    "outcome": "REJECTED",
+    "reason_codes": [
+      "REVIEW-REJECTED",
+      "CONV-COACHED"
+    ],
+    "actor": {
+      "type": "operator_user",
+      "ref_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "hash": "f7081a2045e72a8b705f53ca88d75dcb61cabc28b16cecdd9cef10f147685ae9",
+  "signature": "zVVqnKNiR2TtHsw9QZ9A-EcnOUHnvPBNc8TlC0LiVZ104w20GtZOLt6eX2wl9h9IukUSn6AzQAZuTnrmXLVSCw"
+}

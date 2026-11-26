@@ -1,0 +1,31 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "key_id": "test-1",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "note": null,
+    "kind": "resolution",
+    "orn": "7Q2K-000002",
+    "seq": 2,
+    "prev_hash": "a6ec71fd9b00fcfeb52b91adfa732aac17d6a6388fe7fd101575f1c54e52a764",
+    "outcome": "VERIFIED",
+    "reason_codes": [
+      "REVIEW-CLEARED"
+    ],
+    "actor": {
+      "type": "operator_user",
+      "ref_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "hash": "02fe3731fdb0438a88742bf448d39da1b187bc57dbf10aaa4d88cb3a7e43b505",
+  "signature": "F20Ct3ov4ZtpXQe68HDrq38SgJMtYiuc6_cM35mwb26P_uQuP1EmcXa5MH1pEDcVWRJAU5B3Kv02HgyMCDp9BA"
+}

@@ -1,0 +1,70 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions: {}
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with: {go-version-file: go.mod, cache: false}
+      - name: Run all tests including the shared-vector cases
+        run: go test -race -shuffle=on ./...
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: release
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with: {go-version-file: go.mod, cache: false}
+      - name: Install checksum-pinned release tools
+        run: |
+          python3 scripts/release_tools.py "$RUNNER_TEMP/release-tools" goreleaser syft cosign
+          echo "$RUNNER_TEMP/release-tools" >> "$GITHUB_PATH"
+      - name: Build, sign, upload, then publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+          SYFT_CHECK_FOR_APP_UPDATE: 'false'
+        run: python3 scripts/release_publish.py "$RELEASE_TAG"
+  check:
+    needs: publish
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {runner: ubuntu-latest, target: linux_amd64}
+          - {runner: macos-15-intel, target: darwin_amd64}
+          - {runner: windows-latest, target: windows_amd64}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 5
+    permissions: {contents: read}
+    defaults:
+      run: {shell: bash}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - name: Install pinned signature verifier
+        run: |
+          python scripts/release_tools.py "$RUNNER_TEMP/release-tools" cosign
+          echo "$RUNNER_TEMP/release-tools" >> "$GITHUB_PATH"
+      - name: Authenticate the published download and run both outcomes
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+          RELEASE_TARGET: ${{ matrix.target }}
+        run: python scripts/release_check.py "$RELEASE_TAG" "$RELEASE_TARGET"

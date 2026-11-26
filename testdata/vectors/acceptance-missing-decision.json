@@ -1,0 +1,28 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "orn": "7Q2K-000002",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "key_id": "test-1",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "note": null,
+    "kind": "acceptance",
+    "seq": 2,
+    "prev_hash": "9d5773ba4bc812b1380677a0dad45b39bebecf6a7f6d0772df00933dd933356f",
+    "outcome": "REJECTED",
+    "party": "buyer",
+    "actor": {
+      "type": "party_user",
+      "ref_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  "hash": "00d88a166c267712a0b24adaea9c1cd47d20230f67115c44589795da3ea343fa",
+  "signature": "TflsYBoqiC7Hut3vSUXbzRaQodX2bq1s7oeHhCRU2tn9caiSMBrnZisBFidGmUN1qs6FavSzqyWWgU6yWwJsAg"
+}

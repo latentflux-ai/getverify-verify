@@ -1,0 +1,317 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "kind": "decision",
+    "orn": "7Q2K-000018",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "seq": 18,
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "channel": "call",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "mode": "verdict",
+    "outcome": "REJECTED",
+    "reason_codes": [
+      "CONV-NOT-DECISION-MAKER"
+    ],
+    "stages": [
+      {
+        "stage": "identity",
+        "status": "pass",
+        "reason_codes": [
+          "IDENT-OUT-OF-AREA",
+          "IDENT-LINE-TYPE",
+          "DUP-WITHIN-WINDOW",
+          "DUR-BELOW-BUFFER",
+          "CONV-NO-TRANSCRIPT",
+          "CONV-NOT-LIVE",
+          "CONV-COACHED",
+          "CONV-NOT-DECISION-MAKER",
+          "CONV-NO-NEED",
+          "CONV-UNVERIFIED-QUOTE",
+          "CONV-EXTRACTOR-DISAGREE",
+          "CONV-NO-EVIDENCE",
+          "OUTCOME-MISSING",
+          "PATTERN-VELOCITY",
+          "PATTERN-CLUSTER",
+          "REVIEW-CLEARED",
+          "REVIEW-REJECTED",
+          "BUYER-ACCEPTED",
+          "BUYER-RETURNED",
+          "IDENT-LOOKUP-UNAVAILABLE",
+          "CONV-GRADER-MISMATCH",
+          "EVID-FETCH-FAILED",
+          "EVID-STT-FAILED",
+          "CONV-LOW-CONFIDENCE-STT"
+        ],
+        "evidence": []
+      },
+      {
+        "stage": "duplicates",
+        "status": "pass",
+        "reason_codes": [
+          "IDENT-OUT-OF-AREA",
+          "IDENT-LINE-TYPE",
+          "DUP-WITHIN-WINDOW",
+          "DUR-BELOW-BUFFER",
+          "CONV-NO-TRANSCRIPT",
+          "CONV-NOT-LIVE",
+          "CONV-COACHED",
+          "CONV-NOT-DECISION-MAKER",
+          "CONV-NO-NEED",
+          "CONV-UNVERIFIED-QUOTE",
+          "CONV-EXTRACTOR-DISAGREE",
+          "CONV-NO-EVIDENCE",
+          "OUTCOME-MISSING",
+          "PATTERN-VELOCITY",
+          "PATTERN-CLUSTER",
+          "REVIEW-CLEARED",
+          "REVIEW-REJECTED",
+          "BUYER-ACCEPTED",
+          "BUYER-RETURNED",
+          "IDENT-LOOKUP-UNAVAILABLE",
+          "CONV-GRADER-MISMATCH",
+          "EVID-FETCH-FAILED",
+          "EVID-STT-FAILED",
+          "CONV-LOW-CONFIDENCE-STT"
+        ],
+        "evidence": []
+      },
+      {
+        "stage": "conversation",
+        "status": "fail",
+        "reason_codes": [
+          "IDENT-OUT-OF-AREA",
+          "IDENT-LINE-TYPE",
+          "DUP-WITHIN-WINDOW",
+          "DUR-BELOW-BUFFER",
+          "CONV-NO-TRANSCRIPT",
+          "CONV-NOT-LIVE",
+          "CONV-COACHED",
+          "CONV-NOT-DECISION-MAKER",
+          "CONV-NO-NEED",
+          "CONV-UNVERIFIED-QUOTE",
+          "CONV-EXTRACTOR-DISAGREE",
+          "CONV-NO-EVIDENCE",
+          "OUTCOME-MISSING",
+          "PATTERN-VELOCITY",
+          "PATTERN-CLUSTER",
+          "REVIEW-CLEARED",
+          "REVIEW-REJECTED",
+          "BUYER-ACCEPTED",
+          "BUYER-RETURNED",
+          "IDENT-LOOKUP-UNAVAILABLE",
+          "CONV-GRADER-MISMATCH",
+          "EVID-FETCH-FAILED",
+          "EVID-STT-FAILED",
+          "CONV-LOW-CONFIDENCE-STT"
+        ],
+        "evidence": [
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 999,
+              "start_char": 100,
+              "end_char": 999
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          },
+          {
+            "locator": {
+              "kind": "time",
+              "start_ms": 100000,
+              "end_ms": 120000
+            },
+            "commit": "9999999999999999999999999999999999999999999999999999999999999999"
+          }
+        ]
+      },
+      {
+        "stage": "outcome",
+        "status": "pass",
+        "reason_codes": [
+          "IDENT-OUT-OF-AREA",
+          "IDENT-LINE-TYPE",
+          "DUP-WITHIN-WINDOW",
+          "DUR-BELOW-BUFFER",
+          "CONV-NO-TRANSCRIPT",
+          "CONV-NOT-LIVE",
+          "CONV-COACHED",
+          "CONV-NOT-DECISION-MAKER",
+          "CONV-NO-NEED",
+          "CONV-UNVERIFIED-QUOTE",
+          "CONV-EXTRACTOR-DISAGREE",
+          "CONV-NO-EVIDENCE",
+          "OUTCOME-MISSING",
+          "PATTERN-VELOCITY",
+          "PATTERN-CLUSTER",
+          "REVIEW-CLEARED",
+          "REVIEW-REJECTED",
+          "BUYER-ACCEPTED",
+          "BUYER-RETURNED",
+          "IDENT-LOOKUP-UNAVAILABLE",
+          "CONV-GRADER-MISMATCH",
+          "EVID-FETCH-FAILED",
+          "EVID-STT-FAILED",
+          "CONV-LOW-CONFIDENCE-STT"
+        ],
+        "evidence": []
+      },
+      {
+        "stage": "pattern",
+        "status": "pass",
+        "reason_codes": [
+          "IDENT-OUT-OF-AREA",
+          "IDENT-LINE-TYPE",
+          "DUP-WITHIN-WINDOW",
+          "DUR-BELOW-BUFFER",
+          "CONV-NO-TRANSCRIPT",
+          "CONV-NOT-LIVE",
+          "CONV-COACHED",
+          "CONV-NOT-DECISION-MAKER",
+          "CONV-NO-NEED",
+          "CONV-UNVERIFIED-QUOTE",
+          "CONV-EXTRACTOR-DISAGREE",
+          "CONV-NO-EVIDENCE",
+          "OUTCOME-MISSING",
+          "PATTERN-VELOCITY",
+          "PATTERN-CLUSTER",
+          "REVIEW-CLEARED",
+          "REVIEW-REJECTED",
+          "BUYER-ACCEPTED",
+          "BUYER-RETURNED",
+          "IDENT-LOOKUP-UNAVAILABLE",
+          "CONV-GRADER-MISMATCH",
+          "EVID-FETCH-FAILED",
+          "EVID-STT-FAILED",
+          "CONV-LOW-CONFIDENCE-STT"
+        ],
+        "evidence": []
+      }
+    ],
+    "observation_set_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+    "producers": [
+      {
+        "role": "extractor",
+        "name": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "served_model": "claude-sonnet-5-5",
+        "prompt_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "runs": 3
+      },
+      {
+        "role": "stt",
+        "name": "synthetic",
+        "model": "stt-v1",
+        "served_model": "stt-v1",
+        "prompt_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "runs": 1
+      }
+    ],
+    "evidence_hashes": {
+      "transcript_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "recording_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "supersedes": null,
+    "actor": {
+      "type": "system",
+      "ref_hash": null
+    },
+    "note": null,
+    "prev_hash": "4444444444444444444444444444444444444444444444444444444444444444",
+    "key_id": "test-1"
+  },
+  "hash": "3860a0eb02d1917e18c799c3542db4711e4eaee7160591a703315369874ab41c",
+  "signature": "VNCaekb7jU19-blQ2w4snrKrG5vz5mOtPbiYOl6ndPL0uIeAxvc3F5z0qV1HyZu_-X9cibzvCa_V40DWlDduCA"
+}

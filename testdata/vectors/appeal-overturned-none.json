@@ -1,0 +1,38 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "key_id": "test-1",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "note": null,
+    "kind": "appeal",
+    "orn": "7Q2K-000002",
+    "seq": 2,
+    "prev_hash": "9d5773ba4bc812b1380677a0dad45b39bebecf6a7f6d0772df00933dd933356f",
+    "supersedes": {
+      "orn": "7Q2K-000001",
+      "hash": "9d5773ba4bc812b1380677a0dad45b39bebecf6a7f6d0772df00933dd933356f"
+    },
+    "outcome": "VERIFIED",
+    "result": "overturned",
+    "decisions": {
+      "network": "none",
+      "buyer": "overturn"
+    },
+    "appeal_ref": "00000000-0000-4000-8000-000000000312",
+    "actor": {
+      "type": "party_user",
+      "ref_hash": "9766210f478bba3a0fc5ba931248eb3a53d8db50c5f6cc75d6efccc977ab1807"
+    }
+  },
+  "hash": "ed849a44f8bb57914643e25a065fbce6f4679a71dfed1a14fa81292d2b74384e",
+  "signature": "XEBxVe2Ci6ZDNoWqi1wg4M2VWB1PSV153hjHUrmU3oCL8CEEVjsOzX49u-3I5CPEFmcpp0WHSvFTguf-CzIAAQ"
+}

@@ -1,0 +1,18 @@
+{
+  "keys": [
+    {
+      "key_id": "test-1",
+      "algorithm": "Ed25519",
+      "public_key_b64": "MCowBQYDK2VwAyEAiojj3XQJ8ZX9UtstPLpdcspnCb8dlBIb83SIAbQPb1w=",
+      "valid_from": "2026-10-01T00:00:00Z",
+      "valid_to": "2026-10-08T00:00:00Z"
+    },
+    {
+      "key_id": "test-2",
+      "algorithm": "Ed25519",
+      "public_key_b64": "MCowBQYDK2VwAyEAgTl3Dqh9F19Wo1Rmw0x+zMuNipG07jeiXfYPW4/Js5Q=",
+      "valid_from": "2026-10-08T00:00:00Z",
+      "valid_to": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "orn": "7Q2K-000003",
+  "log_id": "00000000-0000-4000-8000-000000000001",
+  "leaf_index": 2,
+  "tree_size": 4,
+  "leaf_hash": "b861b3a4570b6c49d60b8731d2e3417e76e11605c0a49a0c83294b417992321a",
+  "audit_path": [
+    "954f20f11aab327cb344598c6485abb0c112230476cec9f24b18740e870947ea",
+    "c95428187b53d85f6d5f301bf87bad495a82dd6472bc2f9121370b5cc80584cd"
+  ],
+  "checkpoint": {
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "tree_size": 4,
+    "root_hash": "2dff7f01bc7fe0e713464aaa00b1f3d60e3ea8146251e16d70861fd4b46d70a3",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "key_id": "test-1",
+    "signature": "zSO_qsZXJCxu_TN5zTkX9Kcyj2tJhgIPFH0y2LdOScI_pASyeQ0gPA5Bg_CS6FvRMIWjx_O55HYbMkOJPDfyAw"
+  }
+}

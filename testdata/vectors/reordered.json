@@ -1,0 +1,68 @@
+{
+  "signature": "MCym0jl4nvbObCg3i4K6yBNBchtkX52VeLMJVtyUByjshe6Nk1BGMc-LjC5jbTpzJhztKTBi9Lf-Mtd8B8HcBA",
+  "hash": "9d5773ba4bc812b1380677a0dad45b39bebecf6a7f6d0772df00933dd933356f",
+  "body": {
+    "key_id": "test-1",
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "note": null,
+    "actor": {
+      "type": "system",
+      "ref_hash": null
+    },
+    "supersedes": null,
+    "evidence_hashes": {
+      "transcript_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    "producers": [
+      {
+        "role": "extractor",
+        "name": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "served_model": "claude-sonnet-5-5",
+        "prompt_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "runs": 3
+      }
+    ],
+    "observation_set_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+    "stages": [
+      {
+        "stage": "conversation",
+        "status": "fail",
+        "reason_codes": [
+          "CONV-NOT-DECISION-MAKER"
+        ],
+        "evidence": [
+          {
+            "locator": {
+              "kind": "turn",
+              "turn": 0,
+              "start_char": 0,
+              "end_char": 56
+            },
+            "commit": "588f82eaa4d85bbf0e9b02c8471787a424cb65ba82df0f8aa23fa76e500aefcc"
+          }
+        ]
+      }
+    ],
+    "reason_codes": [
+      "CONV-NOT-DECISION-MAKER"
+    ],
+    "outcome": "REJECTED",
+    "mode": "verdict",
+    "rules_version": "roofing-1",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "channel": "call",
+    "data_origin": "synthetic",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "seq": 1,
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "orn": "7Q2K-000001",
+    "kind": "decision",
+    "schema": "getverify.receipt/v1"
+  }
+}

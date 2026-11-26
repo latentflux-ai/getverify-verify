@@ -1,0 +1,9 @@
+GetVerify offline verifier
+Copyright 2026 Latentflux
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This distribution includes public synthetic test vectors. Their keys are test
+fixtures and must never be used as production trust sources.
+
+Third-party Go dependencies retain their own licenses and copyright notices.

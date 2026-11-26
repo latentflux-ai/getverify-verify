@@ -1,0 +1,35 @@
+{
+  "body": {
+    "schema": "getverify.receipt/v1",
+    "log_id": "00000000-0000-4000-8000-000000000001",
+    "issued_at": "2026-10-07T00:00:00Z",
+    "data_origin": "synthetic",
+    "key_id": "test-1",
+    "call_ref": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "contract": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "version": 2,
+      "body_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "rules_version": "roofing-1",
+    "note": null,
+    "kind": "resolution",
+    "orn": "7Q2K-000002",
+    "seq": 2,
+    "prev_hash": "a6ec71fd9b00fcfeb52b91adfa732aac17d6a6388fe7fd101575f1c54e52a764",
+    "supersedes": {
+      "orn": "7Q2K-000001",
+      "hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "outcome": "VERIFIED",
+    "reason_codes": [
+      "REVIEW-CLEARED"
+    ],
+    "actor": {
+      "type": "operator_user",
+      "ref_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "hash": "fdfe01d6d332a29a6468b0084c1600647c5ca5674af98da32c3aa19ceacc8806",
+  "signature": "ZjUVVtlrPfCC7sXar9pykcoEDeqFyxbswfl6_tApqe-A98ttLBWGQ-Q234R7oMlqgvzcrd8abssVCrQDMrJfDg"
+}

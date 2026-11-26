@@ -1,0 +1,4 @@
+{
+  "command": "getverify receipt examples/receipt.json --keys examples/keys.json --proof examples/proof.json --quotes examples/bundle.json",
+  "output": "  [ok] receipt format and schema\n  [ok] canonical body within 4096 bytes\n  [ok] content hash matches\n  [ok] signing key valid at issue time\n  [ok] signed by key \"test-1\" (valid from 2026-10-01T00:00:00Z)\n  [ok] inclusion proof format and receipt binding\n  [ok] Merkle root matches checkpoint\n  [ok] checkpoint signing key valid at issue time\n  [ok] checkpoint signature verified; included in checkpoint of 8 receipts issued 2026-10-08T00:00:00Z\n  [ok] 1 of 1 distinct quote commitments match\nVALID"
+}

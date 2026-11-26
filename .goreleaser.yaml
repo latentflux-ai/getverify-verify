@@ -1,0 +1,46 @@
+version: 2
+project_name: getverify
+builds:
+  - main: ./cmd/getverify
+    binary: getverify
+    env: [CGO_ENABLED=0]
+    goos: [darwin, linux, windows]
+    goarch: [amd64, arm64]
+    ignore:
+      - {goos: windows, goarch: arm64}
+    flags: [-trimpath]
+    ldflags:
+      - -s -w -X main.version={{ .Version }} -X main.commit={{ .Commit }}
+archives:
+  - formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+    name_template: '{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}'
+    files:
+      - LICENSE
+      - NOTICE
+      - README.md
+      - src: examples/*
+        dst: examples
+        strip_parent: true
+checksum:
+  name_template: checksums.txt
+  algorithm: sha256
+sboms:
+  - artifacts: archive
+    documents: ['{{ .ArtifactName }}.spdx.json']
+    args: [scan, '$artifact', --output, 'spdx-json=$document']
+signs:
+  - cmd: cosign
+    signature: '${artifact}.sigstore.json'
+    args: [sign-blob, '--bundle=${signature}', '${artifact}', --yes]
+    artifacts: checksum
+release:
+  github: {owner: latentflux-ai, name: getverify-verify}
+  draft: true
+  prerelease: auto
+  preflight:
+    fail_on_error: true
+changelog:
+  disable: true
